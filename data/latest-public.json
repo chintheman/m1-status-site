@@ -1,10 +1,10 @@
 {
-  "ts": "2026-11-29T23:13:16+08:00",
+  "ts": "2026-11-29T23:28:25+08:00",
   "host": "MacBookAir",
   "collector_version": "0.1.0",
   "meta": {
     "collector_ok": true,
-    "duration_ms": 2697,
+    "duration_ms": 2309,
     "errors": []
   },
   "power": {
@@ -20,50 +20,50 @@
   },
   "memory": {
     "total_gb": 8.0,
-    "free_pct": 79.0,
+    "free_pct": 78.0,
     "pressure_level": "normal",
-    "swap_used_mb": 665.1,
+    "swap_used_mb": 657.1,
     "swap_total_mb": 2048.0,
-    "compressed_mb": 519.0,
-    "wired_mb": 1007.5,
+    "compressed_mb": 600.4,
+    "wired_mb": 1009.4,
     "breakdown": {
-      "hermes_mb": 963,
+      "hermes_mb": 920,
       "hermes_procs": 16,
-      "claude_mb": 1382,
+      "claude_mb": 1566,
       "claude_procs": 8,
-      "other_mb": 1845,
+      "other_mb": 1610,
       "other_procs": 193
     }
   },
   "cpu": {
-    "load1": 1.96,
-    "load5": 1.83,
-    "load15": 1.77,
+    "load1": 1.5,
+    "load5": 1.75,
+    "load15": 1.78,
     "thermal_pressure": "nominal",
     "cpu_speed_limit_pct": 100,
     "top_processes": [
       {
-        "cpu": 18.8,
+        "cpu": 20.2,
         "mem": 0.2,
         "name": "Python"
       },
       {
-        "cpu": 16.4,
-        "mem": 0.2,
+        "cpu": 16.1,
+        "mem": 0.3,
         "name": "WindowServer"
       },
       {
-        "cpu": 6.3,
-        "mem": 8.5,
+        "cpu": 11.0,
+        "mem": 8.8,
         "name": "python3"
       },
       {
-        "cpu": 5.4,
-        "mem": 0.9,
-        "name": "python3"
+        "cpu": 2.1,
+        "mem": 2.7,
+        "name": "claude"
       },
       {
-        "cpu": 1.0,
+        "cpu": 0.9,
         "mem": 0.1,
         "name": "launchd"
       }
@@ -77,7 +77,7 @@
     "smart_status": "Verified"
   },
   "network": {
-    "latency_ms": 9.694,
+    "latency_ms": 11.728,
     "packet_loss_pct": 0.0,
     "down_mbps": 0.02,
     "up_mbps": 0.01,
@@ -97,7 +97,7 @@
   "system": {
     "macos_version": "26.5.1",
     "boot_time": "2026-11-25T15:03:22+08:00",
-    "uptime_s": 374996,
+    "uptime_s": 375905,
     "unexpected_reboot": false,
     "panic_count_7d": 1,
     "display_asleep": null
@@ -106,7 +106,7 @@
     "running_apps": 7,
     "apps_with_windows": null,
     "registered_apps": 7,
-    "active_claude_sessions": 10,
+    "active_claude_sessions": 6,
     "hermes_sessions_count": 173
   },
   "battery_condition": {
