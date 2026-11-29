@@ -1,10 +1,10 @@
 {
-  "ts": "2026-11-30T03:41:57+08:00",
+  "ts": "2026-11-30T03:57:05+08:00",
   "host": "MacBookAir",
   "collector_version": "0.1.0",
   "meta": {
     "collector_ok": true,
-    "duration_ms": 2707,
+    "duration_ms": 2302,
     "errors": []
   },
   "power": {
@@ -24,48 +24,48 @@
     "pressure_level": "normal",
     "swap_used_mb": 593.1,
     "swap_total_mb": 2048.0,
-    "compressed_mb": 385.3,
-    "wired_mb": 954.3,
+    "compressed_mb": 386.4,
+    "wired_mb": 965.5,
     "breakdown": {
-      "hermes_mb": 826,
+      "hermes_mb": 827,
       "hermes_procs": 13,
-      "claude_mb": 1629,
+      "claude_mb": 1657,
       "claude_procs": 8,
-      "other_mb": 1020,
+      "other_mb": 1023,
       "other_procs": 189
     }
   },
   "cpu": {
-    "load1": 1.6,
-    "load5": 1.71,
-    "load15": 1.74,
+    "load1": 1.55,
+    "load5": 1.63,
+    "load15": 1.7,
     "thermal_pressure": "nominal",
     "cpu_speed_limit_pct": 100,
     "top_processes": [
       {
-        "cpu": 17.3,
-        "mem": 0.2,
-        "name": "Python"
-      },
-      {
-        "cpu": 13.2,
+        "cpu": 15.7,
         "mem": 0.2,
         "name": "WindowServer"
       },
       {
-        "cpu": 9.4,
-        "mem": 2.8,
-        "name": "claude"
+        "cpu": 13.6,
+        "mem": 0.2,
+        "name": "Python"
       },
       {
-        "cpu": 8.1,
+        "cpu": 5.3,
         "mem": 8.6,
         "name": "python3"
       },
       {
-        "cpu": 5.1,
+        "cpu": 5.0,
         "mem": 0.1,
         "name": "Python"
+      },
+      {
+        "cpu": 1.7,
+        "mem": 0.2,
+        "name": "logd"
       }
     ]
   },
@@ -77,9 +77,9 @@
     "smart_status": "Verified"
   },
   "network": {
-    "latency_ms": 14.469,
+    "latency_ms": 14.724,
     "packet_loss_pct": 0.0,
-    "down_mbps": 0.04,
+    "down_mbps": 0.02,
     "up_mbps": 0.01,
     "wifi": {
       "signal_dbm": -27,
@@ -97,7 +97,7 @@
   "system": {
     "macos_version": "26.5.1",
     "boot_time": "2026-11-25T15:03:22+08:00",
-    "uptime_s": 391117,
+    "uptime_s": 392026,
     "unexpected_reboot": false,
     "panic_count_7d": 1,
     "display_asleep": null
