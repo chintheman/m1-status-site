@@ -1,10 +1,10 @@
 {
-  "ts": "2026-11-30T04:42:48+08:00",
+  "ts": "2026-11-30T04:58:16+08:00",
   "host": "MacBookAir",
   "collector_version": "0.1.0",
   "meta": {
     "collector_ok": true,
-    "duration_ms": 20924,
+    "duration_ms": 2246,
     "errors": []
   },
   "power": {
@@ -12,7 +12,7 @@
     "charge_pct": 100,
     "state": "charged",
     "cycle_count": 1441.0,
-    "temperature_c": 30.9,
+    "temperature_c": 31.0,
     "design_capacity_mah": 4382.0,
     "current_capacity_pct": 100.0,
     "is_charging": false,
@@ -20,66 +20,66 @@
   },
   "memory": {
     "total_gb": 8.0,
-    "free_pct": 78.0,
+    "free_pct": 79.0,
     "pressure_level": "normal",
     "swap_used_mb": 378.1,
     "swap_total_mb": 2048.0,
-    "compressed_mb": 648.3,
-    "wired_mb": 955.3,
+    "compressed_mb": 555.3,
+    "wired_mb": 966.8,
     "breakdown": {
-      "hermes_mb": 968,
-      "hermes_procs": 22,
-      "claude_mb": 1326,
+      "hermes_mb": 829,
+      "hermes_procs": 15,
+      "claude_mb": 1462,
       "claude_procs": 8,
-      "other_mb": 916,
+      "other_mb": 967,
       "other_procs": 190
     }
   },
   "cpu": {
-    "load1": 1.21,
-    "load5": 1.54,
-    "load15": 1.69,
+    "load1": 1.51,
+    "load5": 1.64,
+    "load15": 1.68,
     "thermal_pressure": "nominal",
     "cpu_speed_limit_pct": 100,
     "top_processes": [
       {
-        "cpu": 20.0,
+        "cpu": 80.3,
+        "mem": 8.5,
+        "name": "python3"
+      },
+      {
+        "cpu": 12.9,
         "mem": 0.2,
         "name": "WindowServer"
       },
       {
-        "cpu": 17.8,
-        "mem": 0.5,
-        "name": "python"
-      },
-      {
-        "cpu": 8.2,
-        "mem": 0.3,
-        "name": "Python"
-      },
-      {
-        "cpu": 6.0,
-        "mem": 0.1,
-        "name": "launchd"
-      },
-      {
-        "cpu": 4.2,
+        "cpu": 11.3,
         "mem": 0.2,
         "name": "Python"
+      },
+      {
+        "cpu": 3.4,
+        "mem": 0.1,
+        "name": "mds"
+      },
+      {
+        "cpu": 3.4,
+        "mem": 0.2,
+        "name": "mds_stores"
       }
     ]
   },
   "disk": {
     "total_gb": 228.0,
-    "used_gb": 178.0,
-    "free_gb": 14.0,
-    "pct_used": 93.0,
+    "used_gb": 175.0,
+    "free_gb": 17.0,
+    "pct_used": 92.0,
     "smart_status": "Verified"
   },
   "network": {
-    "latency_ms": 10.112,
+    "latency_ms": 8.499,
     "packet_loss_pct": 0.0,
-    "down_mbps": 0.04,
+    "down_mbps": 0.02,
     "up_mbps": 0.01,
     "wifi": {
       "signal_dbm": -27,
@@ -97,7 +97,7 @@
   "system": {
     "macos_version": "26.5.1",
     "boot_time": "2026-11-25T15:03:22+08:00",
-    "uptime_s": 394772,
+    "uptime_s": 395696,
     "unexpected_reboot": false,
     "panic_count_7d": 1,
     "display_asleep": null
@@ -106,7 +106,7 @@
     "running_apps": 2,
     "apps_with_windows": null,
     "registered_apps": 2,
-    "active_claude_sessions": 0,
+    "active_claude_sessions": 7,
     "hermes_sessions_count": 173
   },
   "battery_condition": {
