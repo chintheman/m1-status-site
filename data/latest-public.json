@@ -1,10 +1,10 @@
 {
-  "ts": "2026-11-30T18:32:23+08:00",
+  "ts": "2026-11-30T18:47:34+08:00",
   "host": "MacBookAir",
   "collector_version": "0.1.0",
   "meta": {
     "collector_ok": true,
-    "duration_ms": 4241,
+    "duration_ms": 6843,
     "errors": []
   },
   "power": {
@@ -20,51 +20,51 @@
   },
   "memory": {
     "total_gb": 8.0,
-    "free_pct": 54.0,
+    "free_pct": 60.0,
     "pressure_level": "normal",
     "swap_used_mb": 452.8,
     "swap_total_mb": 1024.0,
-    "compressed_mb": 2311.8,
-    "wired_mb": 1153.8,
+    "compressed_mb": 1827.6,
+    "wired_mb": 1153.5,
     "breakdown": {
-      "hermes_mb": 364,
+      "hermes_mb": 778,
       "hermes_procs": 14,
-      "claude_mb": 1335,
+      "claude_mb": 1411,
       "claude_procs": 9,
-      "other_mb": 2553,
-      "other_procs": 359
+      "other_mb": 2495,
+      "other_procs": 360
     }
   },
   "cpu": {
-    "load1": 1.78,
-    "load5": 1.65,
-    "load15": 1.5,
+    "load1": 1.33,
+    "load5": 1.38,
+    "load15": 1.41,
     "thermal_pressure": "nominal",
     "cpu_speed_limit_pct": 100,
     "top_processes": [
       {
-        "cpu": 19.0,
+        "cpu": 18.9,
         "mem": 0.2,
         "name": "Python"
       },
       {
-        "cpu": 8.6,
-        "mem": 2.9,
+        "cpu": 6.5,
+        "mem": 8.0,
         "name": "python3"
       },
       {
-        "cpu": 5.4,
-        "mem": 2.3,
+        "cpu": 2.9,
+        "mem": 1.9,
         "name": "claude"
       },
       {
-        "cpu": 3.0,
-        "mem": 2.1,
-        "name": "claude"
+        "cpu": 2.7,
+        "mem": 0.2,
+        "name": "Finder"
       },
       {
-        "cpu": 2.5,
-        "mem": 2.1,
+        "cpu": 1.2,
+        "mem": 2.6,
         "name": "claude"
       }
     ]
@@ -77,10 +77,10 @@
     "smart_status": "Verified"
   },
   "network": {
-    "latency_ms": 10.8,
+    "latency_ms": 12.988,
     "packet_loss_pct": 0.0,
-    "down_mbps": 0.23,
-    "up_mbps": 0.04,
+    "down_mbps": 0.08,
+    "up_mbps": 0.02,
     "wifi": {
       "signal_dbm": -26,
       "noise_dbm": -91,
@@ -97,7 +97,7 @@
   "system": {
     "macos_version": "26.5.1",
     "boot_time": "2026-11-25T15:03:22+08:00",
-    "uptime_s": 444543,
+    "uptime_s": 445455,
     "unexpected_reboot": false,
     "panic_count_7d": 0,
     "display_asleep": null
@@ -105,8 +105,8 @@
   "activity": {
     "running_apps": 8,
     "apps_with_windows": 8,
-    "registered_apps": 47,
-    "active_claude_sessions": 6,
+    "registered_apps": 48,
+    "active_claude_sessions": 7,
     "hermes_sessions_count": 173
   },
   "battery_condition": {
