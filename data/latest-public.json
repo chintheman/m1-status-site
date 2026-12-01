@@ -1,10 +1,10 @@
 {
-  "ts": "2026-12-01T09:04:30+08:00",
+  "ts": "2026-12-01T09:19:45+08:00",
   "host": "MacBookAir",
   "collector_version": "0.1.0",
   "meta": {
     "collector_ok": true,
-    "duration_ms": 3465,
+    "duration_ms": 4073,
     "errors": []
   },
   "power": {
@@ -20,52 +20,52 @@
   },
   "memory": {
     "total_gb": 8.0,
-    "free_pct": 66.0,
+    "free_pct": 65.0,
     "pressure_level": "normal",
-    "swap_used_mb": 1250.2,
+    "swap_used_mb": 1242.2,
     "swap_total_mb": 2048.0,
-    "compressed_mb": 1359.6,
-    "wired_mb": 1187.9,
+    "compressed_mb": 1427.9,
+    "wired_mb": 1165.6,
     "breakdown": {
-      "hermes_mb": 516,
+      "hermes_mb": 804,
       "hermes_procs": 13,
-      "claude_mb": 1278,
+      "claude_mb": 1377,
       "claude_procs": 8,
-      "other_mb": 2548,
+      "other_mb": 2131,
       "other_procs": 484
     }
   },
   "cpu": {
-    "load1": 1.46,
-    "load5": 1.35,
-    "load15": 1.25,
+    "load1": 1.07,
+    "load5": 1.2,
+    "load15": 1.24,
     "thermal_pressure": "nominal",
     "cpu_speed_limit_pct": 100,
     "top_processes": [
       {
-        "cpu": 22.5,
-        "mem": 0.3,
-        "name": "PhotosReliveWidget"
-      },
-      {
-        "cpu": 15.5,
+        "cpu": 25.4,
         "mem": 0.2,
         "name": "Python"
       },
       {
-        "cpu": 8.7,
-        "mem": 0.9,
+        "cpu": 12.0,
+        "mem": 8.5,
         "name": "python3"
       },
       {
-        "cpu": 8.4,
-        "mem": 4.8,
+        "cpu": 1.1,
+        "mem": 0.7,
         "name": "python3"
       },
       {
-        "cpu": 7.0,
-        "mem": 0.1,
-        "name": "photolibraryd"
+        "cpu": 0.7,
+        "mem": 0.2,
+        "name": "Finder"
+      },
+      {
+        "cpu": 0.6,
+        "mem": 0.0,
+        "name": "notifyd"
       }
     ]
   },
@@ -77,13 +77,13 @@
     "smart_status": "Verified"
   },
   "network": {
-    "latency_ms": 9.575,
+    "latency_ms": 15.405,
     "packet_loss_pct": 0.0,
-    "down_mbps": 0.14,
+    "down_mbps": 0.08,
     "up_mbps": 0.02,
     "wifi": {
       "signal_dbm": -27,
-      "noise_dbm": -92,
+      "noise_dbm": -90,
       "phy": "802.11ax",
       "channel": "157 (5GHz, 80MHz)"
     }
@@ -97,7 +97,7 @@
   "system": {
     "macos_version": "26.5.1",
     "boot_time": "2026-11-25T15:03:22+08:00",
-    "uptime_s": 496870,
+    "uptime_s": 497786,
     "unexpected_reboot": false,
     "panic_count_7d": 0,
     "display_asleep": null
