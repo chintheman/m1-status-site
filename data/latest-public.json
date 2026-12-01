@@ -1,10 +1,10 @@
 {
-  "ts": "2026-12-02T06:14:45+08:00",
+  "ts": "2026-12-02T06:29:57+08:00",
   "host": "MacBookAir",
   "collector_version": "0.1.0",
   "meta": {
     "collector_ok": true,
-    "duration_ms": 4185,
+    "duration_ms": 3939,
     "errors": []
   },
   "power": {
@@ -20,50 +20,50 @@
   },
   "memory": {
     "total_gb": 8.0,
-    "free_pct": 57.0,
+    "free_pct": 55.0,
     "pressure_level": "normal",
-    "swap_used_mb": 1056.3,
+    "swap_used_mb": 1048.3,
     "swap_total_mb": 2048.0,
-    "compressed_mb": 2040.5,
-    "wired_mb": 1198.1,
+    "compressed_mb": 2175.2,
+    "wired_mb": 1201.9,
     "breakdown": {
-      "hermes_mb": 328,
+      "hermes_mb": 305,
       "hermes_procs": 13,
-      "claude_mb": 2255,
+      "claude_mb": 2130,
       "claude_procs": 11,
-      "other_mb": 1933,
-      "other_procs": 393
+      "other_mb": 1988,
+      "other_procs": 411
     }
   },
   "cpu": {
-    "load1": 1.18,
-    "load5": 1.29,
-    "load15": 1.27,
+    "load1": 1.15,
+    "load5": 1.26,
+    "load15": 1.26,
     "thermal_pressure": "nominal",
     "cpu_speed_limit_pct": 100,
     "top_processes": [
       {
-        "cpu": 16.3,
+        "cpu": 20.7,
         "mem": 0.2,
         "name": "Python"
       },
       {
-        "cpu": 9.7,
-        "mem": 2.7,
+        "cpu": 10.4,
+        "mem": 2.4,
         "name": "python3"
       },
       {
-        "cpu": 1.6,
-        "mem": 3.5,
+        "cpu": 8.2,
+        "mem": 0.2,
+        "name": "dasd"
+      },
+      {
+        "cpu": 3.0,
+        "mem": 3.3,
         "name": "claude"
       },
       {
-        "cpu": 1.2,
-        "mem": 0.3,
-        "name": "NordVPN"
-      },
-      {
-        "cpu": 1.1,
+        "cpu": 1.0,
         "mem": 0.1,
         "name": "launchd"
       }
@@ -73,14 +73,14 @@
     "total_gb": 228.0,
     "used_gb": 172.0,
     "free_gb": 19.0,
-    "pct_used": 90.0,
+    "pct_used": 91.0,
     "smart_status": "Verified"
   },
   "network": {
-    "latency_ms": 9.141,
+    "latency_ms": 13.108,
     "packet_loss_pct": 0.0,
-    "down_mbps": 0.11,
-    "up_mbps": 0.05,
+    "down_mbps": 3.95,
+    "up_mbps": 0.04,
     "wifi": {
       "signal_dbm": -26,
       "noise_dbm": -93,
@@ -97,7 +97,7 @@
   "system": {
     "macos_version": "26.5.1",
     "boot_time": "2026-11-25T15:03:22+08:00",
-    "uptime_s": 573086,
+    "uptime_s": 573998,
     "unexpected_reboot": false,
     "panic_count_7d": 0,
     "display_asleep": null
