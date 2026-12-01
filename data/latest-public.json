@@ -1,10 +1,10 @@
 {
-  "ts": "2026-12-01T11:52:36+08:00",
+  "ts": "2026-12-01T12:02:45+08:00",
   "host": "MacBookAir",
   "collector_version": "0.1.0",
   "meta": {
     "collector_ok": true,
-    "duration_ms": 3910,
+    "duration_ms": 125196,
     "errors": []
   },
   "power": {
@@ -12,7 +12,7 @@
     "charge_pct": 100,
     "state": "charged",
     "cycle_count": 1441.0,
-    "temperature_c": 31.1,
+    "temperature_c": 31.0,
     "design_capacity_mah": 4382.0,
     "current_capacity_pct": 100.0,
     "is_charging": false,
@@ -20,52 +20,52 @@
   },
   "memory": {
     "total_gb": 8.0,
-    "free_pct": 60.0,
+    "free_pct": 55.0,
     "pressure_level": "normal",
-    "swap_used_mb": 1106.1,
+    "swap_used_mb": 1183.4,
     "swap_total_mb": 2048.0,
-    "compressed_mb": 1768.0,
-    "wired_mb": 1223.4,
+    "compressed_mb": 2104.7,
+    "wired_mb": 1280.2,
     "breakdown": {
-      "hermes_mb": 566,
-      "hermes_procs": 15,
-      "claude_mb": 1978,
+      "hermes_mb": 348,
+      "hermes_procs": 16,
+      "claude_mb": 1713,
       "claude_procs": 9,
-      "other_mb": 2606,
-      "other_procs": 532
+      "other_mb": 2995,
+      "other_procs": 536
     }
   },
   "cpu": {
-    "load1": 1.84,
+    "load1": 1.73,
     "load5": 1.95,
-    "load15": 1.84,
+    "load15": 1.87,
     "thermal_pressure": "nominal",
     "cpu_speed_limit_pct": 100,
     "top_processes": [
       {
-        "cpu": 19.0,
+        "cpu": 21.0,
         "mem": 0.2,
         "name": "Python"
       },
       {
-        "cpu": 7.1,
-        "mem": 5.9,
+        "cpu": 14.2,
+        "mem": 4.4,
+        "name": "claude"
+      },
+      {
+        "cpu": 10.6,
+        "mem": 2.1,
         "name": "python3"
       },
       {
-        "cpu": 6.0,
-        "mem": 6.9,
-        "name": "claude"
+        "cpu": 4.8,
+        "mem": 0.9,
+        "name": "node"
       },
       {
-        "cpu": 2.8,
-        "mem": 2.3,
-        "name": "claude"
-      },
-      {
-        "cpu": 0.8,
-        "mem": 2.7,
-        "name": "claude"
+        "cpu": 1.3,
+        "mem": 0.4,
+        "name": "com.apple.DriverKit-AppleBCMWLAN"
       }
     ]
   },
@@ -77,10 +77,10 @@
     "smart_status": "Verified"
   },
   "network": {
-    "latency_ms": 11.197,
+    "latency_ms": 11.623,
     "packet_loss_pct": 0.0,
-    "down_mbps": 0.5,
-    "up_mbps": 0.33,
+    "down_mbps": 0.32,
+    "up_mbps": 0.35,
     "wifi": {
       "signal_dbm": -26,
       "noise_dbm": -90,
@@ -97,7 +97,7 @@
   "system": {
     "macos_version": "26.5.1",
     "boot_time": "2026-11-25T15:03:22+08:00",
-    "uptime_s": 506956,
+    "uptime_s": 507565,
     "unexpected_reboot": false,
     "panic_count_7d": 0,
     "display_asleep": null
@@ -105,8 +105,8 @@
   "activity": {
     "running_apps": 8,
     "apps_with_windows": 8,
-    "registered_apps": 58,
-    "active_claude_sessions": 21,
+    "registered_apps": 65,
+    "active_claude_sessions": 22,
     "hermes_sessions_count": 173
   },
   "battery_condition": {
@@ -146,31 +146,41 @@
       ]
     },
     "macos": {
-      "count": 1,
+      "count": 3,
       "items": [
         {
           "title": "Safari",
           "version": "27.2",
           "size": "250130KiB,"
+        },
+        {
+          "title": "macOS Tahoe 26.7.3",
+          "version": "26.7.3",
+          "size": "3879163KiB,"
+        },
+        {
+          "title": "macOS 27.2.1",
+          "version": "27.2.1",
+          "size": "11322834KiB,"
         }
       ]
     }
   },
   "token_usage": {
     "hermes": {
-      "sessions": 267,
-      "messages": 1393,
-      "input_tokens": 1923771,
-      "output_tokens": 276200,
-      "total_tokens": 38498851,
-      "top_model": "deepseek-flash"
+      "sessions": null,
+      "messages": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "top_model": null
     },
     "claude": {
-      "active_files_24h": 190,
-      "input_tokens_24h": 123174,
-      "output_tokens_24h": 58717536,
-      "cache_read_24h": 13043409988,
-      "cache_creation_24h": 392362989
+      "active_files_24h": 170,
+      "input_tokens_24h": 56018,
+      "output_tokens_24h": 30724270,
+      "cache_read_24h": 6783825103,
+      "cache_creation_24h": 185229557
     }
   },
   "storage": {
@@ -181,13 +191,13 @@
   },
   "security": {
     "ssh": {
-      "logins_24h": 1,
+      "logins_24h": 4,
       "connections_24h": 1
     }
   },
   "versions": {
-    "claude_code": "2.1.332 (Claude Code)",
-    "claude_code_latest": "2.1.332",
+    "claude_code": "2.1.333 (Claude Code)",
+    "claude_code_latest": "2.1.333",
     "hermes": "0.23.4",
     "hermes_latest": "0.23.5"
   },
