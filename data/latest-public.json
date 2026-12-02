@@ -1,10 +1,10 @@
 {
-  "ts": "2026-12-02T11:52:20+08:00",
+  "ts": "2026-12-02T12:07:35+08:00",
   "host": "MacBookAir",
   "collector_version": "0.1.0",
   "meta": {
     "collector_ok": true,
-    "duration_ms": 4770,
+    "duration_ms": 114326,
     "errors": []
   },
   "power": {
@@ -12,7 +12,7 @@
     "charge_pct": 100,
     "state": "charged",
     "cycle_count": 1441.0,
-    "temperature_c": 31.3,
+    "temperature_c": 31.2,
     "design_capacity_mah": 4382.0,
     "current_capacity_pct": 100.0,
     "is_charging": false,
@@ -20,52 +20,52 @@
   },
   "memory": {
     "total_gb": 8.0,
-    "free_pct": 48.0,
+    "free_pct": 61.0,
     "pressure_level": "normal",
-    "swap_used_mb": 1522.7,
+    "swap_used_mb": 1511.8,
     "swap_total_mb": 2048.0,
-    "compressed_mb": 2549.5,
-    "wired_mb": 1347.0,
+    "compressed_mb": 1671.0,
+    "wired_mb": 1229.3,
     "breakdown": {
-      "hermes_mb": 797,
-      "hermes_procs": 19,
-      "claude_mb": 1191,
+      "hermes_mb": 243,
+      "hermes_procs": 14,
+      "claude_mb": 2177,
       "claude_procs": 10,
-      "other_mb": 2580,
-      "other_procs": 425
+      "other_mb": 1982,
+      "other_procs": 368
     }
   },
   "cpu": {
-    "load1": 4.86,
-    "load5": 4.12,
-    "load15": 3.17,
+    "load1": 2.04,
+    "load5": 2.2,
+    "load15": 2.49,
     "thermal_pressure": "nominal",
     "cpu_speed_limit_pct": 100,
     "top_processes": [
       {
-        "cpu": 107.5,
-        "mem": 2.4,
-        "name": "node"
-      },
-      {
-        "cpu": 42.3,
-        "mem": 0.6,
-        "name": "python3"
-      },
-      {
-        "cpu": 21.3,
+        "cpu": 21.5,
         "mem": 0.2,
         "name": "Python"
       },
       {
-        "cpu": 8.9,
-        "mem": 5.0,
+        "cpu": 13.2,
+        "mem": 6.8,
         "name": "claude"
       },
       {
-        "cpu": 5.8,
+        "cpu": 6.7,
+        "mem": 2.1,
+        "name": "python3"
+      },
+      {
+        "cpu": 4.7,
+        "mem": 5.9,
+        "name": "claude"
+      },
+      {
+        "cpu": 2.2,
         "mem": 1.5,
-        "name": "chrome-headless-shell"
+        "name": "claude"
       }
     ]
   },
@@ -77,10 +77,10 @@
     "smart_status": "Verified"
   },
   "network": {
-    "latency_ms": 10.849,
+    "latency_ms": 9.624,
     "packet_loss_pct": 0.0,
-    "down_mbps": 0.08,
-    "up_mbps": 0.19,
+    "down_mbps": 0.29,
+    "up_mbps": 0.18,
     "wifi": {
       "signal_dbm": -26,
       "noise_dbm": -93,
@@ -97,7 +97,7 @@
   "system": {
     "macos_version": "26.5.1",
     "boot_time": "2026-11-25T15:03:22+08:00",
-    "uptime_s": 593341,
+    "uptime_s": 594255,
     "unexpected_reboot": false,
     "panic_count_7d": 0,
     "display_asleep": null
@@ -105,8 +105,8 @@
   "activity": {
     "running_apps": 8,
     "apps_with_windows": 8,
-    "registered_apps": 63,
-    "active_claude_sessions": 31,
+    "registered_apps": 52,
+    "active_claude_sessions": 34,
     "hermes_sessions_count": 173
   },
   "battery_condition": {
@@ -176,28 +176,28 @@
       "top_model": null
     },
     "claude": {
-      "active_files_24h": 170,
-      "input_tokens_24h": 56018,
-      "output_tokens_24h": 30724270,
-      "cache_read_24h": 6783825103,
-      "cache_creation_24h": 185229557
+      "active_files_24h": 386,
+      "input_tokens_24h": 63264,
+      "output_tokens_24h": 34672125,
+      "cache_read_24h": 6815055258,
+      "cache_creation_24h": 193037144
     }
   },
   "storage": {
-    "caches": "4.3G",
+    "caches": "4.9G",
     "downloads": null,
     "hermes": "28G",
     "wiki": "2.0G"
   },
   "security": {
     "ssh": {
-      "logins_24h": 4,
-      "connections_24h": 1
+      "logins_24h": 11,
+      "connections_24h": 12
     }
   },
   "versions": {
-    "claude_code": "2.1.333 (Claude Code)",
-    "claude_code_latest": "2.1.333",
+    "claude_code": "2.1.334 (Claude Code)",
+    "claude_code_latest": "2.1.334",
     "hermes": "0.23.4",
     "hermes_latest": "0.23.5"
   },
@@ -207,7 +207,7 @@
     "details": {
       "power": "green",
       "memory": "green",
-      "cpu_thermal": "yellow",
+      "cpu_thermal": "green",
       "disk": "green",
       "network": "green",
       "services": "green",
