@@ -1,10 +1,10 @@
 {
-  "ts": "2026-12-03T00:39:36+08:00",
+  "ts": "2026-12-03T00:55:10+08:00",
   "host": "MacBookAir",
   "collector_version": "0.1.0",
   "meta": {
     "collector_ok": true,
-    "duration_ms": 8173,
+    "duration_ms": 6578,
     "errors": []
   },
   "power": {
@@ -12,7 +12,7 @@
     "charge_pct": 100,
     "state": "charged",
     "cycle_count": 1441.0,
-    "temperature_c": 31.5,
+    "temperature_c": 31.6,
     "design_capacity_mah": 4382.0,
     "current_capacity_pct": 100.0,
     "is_charging": false,
@@ -20,52 +20,52 @@
   },
   "memory": {
     "total_gb": 8.0,
-    "free_pct": 58.0,
+    "free_pct": 61.0,
     "pressure_level": "normal",
-    "swap_used_mb": 1850.1,
+    "swap_used_mb": 1951.3,
     "swap_total_mb": 3072.0,
-    "compressed_mb": 1863.8,
-    "wired_mb": 1321.3,
+    "compressed_mb": 1511.2,
+    "wired_mb": 1388.4,
     "breakdown": {
-      "hermes_mb": 206,
+      "hermes_mb": 200,
       "hermes_procs": 16,
-      "claude_mb": 2411,
+      "claude_mb": 2263,
       "claude_procs": 11,
-      "other_mb": 2163,
-      "other_procs": 399
+      "other_mb": 2540,
+      "other_procs": 423
     }
   },
   "cpu": {
-    "load1": 4.96,
-    "load5": 3.57,
-    "load15": 4.01,
+    "load1": 3.96,
+    "load5": 5.38,
+    "load15": 5.18,
     "thermal_pressure": "nominal",
     "cpu_speed_limit_pct": 100,
     "top_processes": [
       {
-        "cpu": 39.0,
-        "mem": 0.4,
-        "name": "mdworker_shared"
+        "cpu": 221.7,
+        "mem": 4.3,
+        "name": "node"
       },
       {
-        "cpu": 30.1,
-        "mem": 0.3,
-        "name": "mdworker_shared"
+        "cpu": 18.5,
+        "mem": 0.1,
+        "name": "fseventsd"
       },
       {
-        "cpu": 26.7,
-        "mem": 0.3,
-        "name": "mdworker_shared"
+        "cpu": 16.2,
+        "mem": 1.4,
+        "name": "python3"
       },
       {
-        "cpu": 26.7,
-        "mem": 0.3,
-        "name": "mdworker_shared"
+        "cpu": 14.5,
+        "mem": 0.2,
+        "name": "Python"
       },
       {
-        "cpu": 26.2,
-        "mem": 0.3,
-        "name": "mdworker_shared"
+        "cpu": 6.9,
+        "mem": 0.2,
+        "name": "(postgres)"
       }
     ]
   },
@@ -77,10 +77,10 @@
     "smart_status": "Verified"
   },
   "network": {
-    "latency_ms": 8.518,
+    "latency_ms": 8.812,
     "packet_loss_pct": 0.0,
-    "down_mbps": 0.23,
-    "up_mbps": 0.18,
+    "down_mbps": 0.38,
+    "up_mbps": 0.53,
     "wifi": {
       "signal_dbm": -25,
       "noise_dbm": -90,
@@ -97,7 +97,7 @@
   "system": {
     "macos_version": "26.5.1",
     "boot_time": "2026-11-25T15:03:22+08:00",
-    "uptime_s": 639380,
+    "uptime_s": 640310,
     "unexpected_reboot": false,
     "panic_count_7d": 0,
     "display_asleep": null
@@ -105,8 +105,8 @@
   "activity": {
     "running_apps": 9,
     "apps_with_windows": 9,
-    "registered_apps": 60,
-    "active_claude_sessions": 30,
+    "registered_apps": 61,
+    "active_claude_sessions": 39,
     "hermes_sessions_count": 173
   },
   "battery_condition": {
@@ -207,7 +207,7 @@
     "details": {
       "power": "green",
       "memory": "green",
-      "cpu_thermal": "yellow",
+      "cpu_thermal": "green",
       "disk": "green",
       "network": "green",
       "services": "green",
