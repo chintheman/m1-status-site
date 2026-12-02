@@ -1,10 +1,10 @@
 {
-  "ts": "2026-12-02T08:02:28+08:00",
+  "ts": "2026-12-02T08:17:44+08:00",
   "host": "MacBookAir",
   "collector_version": "0.1.0",
   "meta": {
     "collector_ok": true,
-    "duration_ms": 4351,
+    "duration_ms": 17470,
     "errors": []
   },
   "power": {
@@ -12,7 +12,7 @@
     "charge_pct": 100,
     "state": "charged",
     "cycle_count": 1441.0,
-    "temperature_c": 31.1,
+    "temperature_c": 30.9,
     "design_capacity_mah": 4382.0,
     "current_capacity_pct": 100.0,
     "is_charging": false,
@@ -20,52 +20,52 @@
   },
   "memory": {
     "total_gb": 8.0,
-    "free_pct": 65.0,
+    "free_pct": 53.0,
     "pressure_level": "normal",
-    "swap_used_mb": 1493.5,
+    "swap_used_mb": 1461.5,
     "swap_total_mb": 2048.0,
-    "compressed_mb": 1378.0,
-    "wired_mb": 1237.0,
+    "compressed_mb": 2220.2,
+    "wired_mb": 1286.9,
     "breakdown": {
-      "hermes_mb": 856,
-      "hermes_procs": 15,
-      "claude_mb": 2021,
+      "hermes_mb": 260,
+      "hermes_procs": 16,
+      "claude_mb": 1922,
       "claude_procs": 11,
-      "other_mb": 2291,
-      "other_procs": 403
+      "other_mb": 1954,
+      "other_procs": 423
     }
   },
   "cpu": {
-    "load1": 1.1,
-    "load5": 1.82,
-    "load15": 1.97,
+    "load1": 1.68,
+    "load5": 1.65,
+    "load15": 1.72,
     "thermal_pressure": "nominal",
     "cpu_speed_limit_pct": 100,
     "top_processes": [
       {
-        "cpu": 17.8,
-        "mem": 8.9,
-        "name": "python3"
-      },
-      {
-        "cpu": 15.9,
+        "cpu": 21.0,
         "mem": 0.2,
         "name": "Python"
       },
       {
-        "cpu": 3.3,
-        "mem": 2.0,
+        "cpu": 2.5,
+        "mem": 1.9,
+        "name": "python3"
+      },
+      {
+        "cpu": 0.9,
+        "mem": 0.1,
+        "name": "launchd"
+      },
+      {
+        "cpu": 0.8,
+        "mem": 3.5,
         "name": "claude"
       },
       {
-        "cpu": 1.8,
-        "mem": 3.6,
-        "name": "claude"
-      },
-      {
-        "cpu": 1.4,
-        "mem": 0.4,
-        "name": "com.apple.DriverKit-AppleBCMWLAN"
+        "cpu": 0.7,
+        "mem": 0.1,
+        "name": "logd"
       }
     ]
   },
@@ -77,12 +77,12 @@
     "smart_status": "Verified"
   },
   "network": {
-    "latency_ms": 9.441,
+    "latency_ms": 15.703,
     "packet_loss_pct": 0.0,
-    "down_mbps": 0.15,
-    "up_mbps": 0.13,
+    "down_mbps": 0.11,
+    "up_mbps": 0.1,
     "wifi": {
-      "signal_dbm": -27,
+      "signal_dbm": -26,
       "noise_dbm": -93,
       "phy": "802.11ax",
       "channel": "157 (5GHz, 80MHz)"
@@ -97,7 +97,7 @@
   "system": {
     "macos_version": "26.5.1",
     "boot_time": "2026-11-25T15:03:22+08:00",
-    "uptime_s": 579548,
+    "uptime_s": 580464,
     "unexpected_reboot": false,
     "panic_count_7d": 0,
     "display_asleep": null
@@ -105,8 +105,8 @@
   "activity": {
     "running_apps": 8,
     "apps_with_windows": 8,
-    "registered_apps": 52,
-    "active_claude_sessions": 17,
+    "registered_apps": 58,
+    "active_claude_sessions": 0,
     "hermes_sessions_count": 173
   },
   "battery_condition": {
