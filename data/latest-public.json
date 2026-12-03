@@ -1,10 +1,10 @@
 {
-  "ts": "2026-12-04T03:39:23+08:00",
+  "ts": "2026-12-04T03:54:44+08:00",
   "host": "MacBookAir",
   "collector_version": "0.1.0",
   "meta": {
     "collector_ok": true,
-    "duration_ms": 4936,
+    "duration_ms": 5895,
     "errors": []
   },
   "power": {
@@ -20,51 +20,51 @@
   },
   "memory": {
     "total_gb": 8.0,
-    "free_pct": 52.0,
+    "free_pct": 44.0,
     "pressure_level": "normal",
-    "swap_used_mb": 2787.4,
+    "swap_used_mb": 2659.4,
     "swap_total_mb": 4096.0,
-    "compressed_mb": 1790.7,
-    "wired_mb": 1802.5,
+    "compressed_mb": 2394.3,
+    "wired_mb": 1852.5,
     "breakdown": {
-      "hermes_mb": 306,
-      "hermes_procs": 15,
-      "claude_mb": 1940,
+      "hermes_mb": 208,
+      "hermes_procs": 16,
+      "claude_mb": 1577,
       "claude_procs": 11,
-      "other_mb": 1827,
-      "other_procs": 400
+      "other_mb": 1867,
+      "other_procs": 428
     }
   },
   "cpu": {
-    "load1": 1.9,
-    "load5": 2.34,
-    "load15": 2.62,
+    "load1": 2.59,
+    "load5": 2.63,
+    "load15": 2.66,
     "thermal_pressure": "nominal",
     "cpu_speed_limit_pct": 100,
     "top_processes": [
       {
-        "cpu": 36.2,
+        "cpu": 33.2,
         "mem": 0.1,
         "name": "fseventsd"
       },
       {
-        "cpu": 19.8,
+        "cpu": 19.3,
         "mem": 0.3,
         "name": "WindowServer"
       },
       {
-        "cpu": 12.5,
+        "cpu": 15.4,
         "mem": 0.2,
         "name": "Python"
       },
       {
-        "cpu": 7.0,
-        "mem": 2.4,
+        "cpu": 9.8,
+        "mem": 1.6,
         "name": "python3"
       },
       {
-        "cpu": 5.5,
-        "mem": 0.3,
+        "cpu": 7.8,
+        "mem": 1.1,
         "name": "Python"
       }
     ]
@@ -77,7 +77,7 @@
     "smart_status": "Verified"
   },
   "network": {
-    "latency_ms": 12.982,
+    "latency_ms": 11.041,
     "packet_loss_pct": 0.0,
     "down_mbps": 0.03,
     "up_mbps": 0.02,
@@ -97,7 +97,7 @@
   "system": {
     "macos_version": "26.5.1",
     "boot_time": "2026-11-25T15:03:22+08:00",
-    "uptime_s": 736564,
+    "uptime_s": 737484,
     "unexpected_reboot": false,
     "panic_count_7d": 0,
     "display_asleep": null
@@ -105,7 +105,7 @@
   "activity": {
     "running_apps": 9,
     "apps_with_windows": 9,
-    "registered_apps": 56,
+    "registered_apps": 63,
     "active_claude_sessions": 17,
     "hermes_sessions_count": 173
   },
