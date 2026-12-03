@@ -1,10 +1,10 @@
 {
-  "ts": "2026-12-03T16:51:37+08:00",
+  "ts": "2026-12-03T17:02:07+08:00",
   "host": "MacBookAir",
   "collector_version": "0.1.0",
   "meta": {
     "collector_ok": true,
-    "duration_ms": 23071,
+    "duration_ms": 14821,
     "errors": []
   },
   "power": {
@@ -20,51 +20,51 @@
   },
   "memory": {
     "total_gb": 8.0,
-    "free_pct": 38.0,
-    "pressure_level": "warn",
-    "swap_used_mb": 1616.0,
+    "free_pct": 48.0,
+    "pressure_level": "normal",
+    "swap_used_mb": 1923.9,
     "swap_total_mb": 3072.0,
-    "compressed_mb": 3117.8,
-    "wired_mb": 1526.8,
+    "compressed_mb": 2421.7,
+    "wired_mb": 1466.9,
     "breakdown": {
-      "hermes_mb": 211,
-      "hermes_procs": 16,
-      "claude_mb": 1620,
-      "claude_procs": 11,
-      "other_mb": 2281,
-      "other_procs": 423
+      "hermes_mb": 178,
+      "hermes_procs": 15,
+      "claude_mb": 2010,
+      "claude_procs": 12,
+      "other_mb": 1969,
+      "other_procs": 449
     }
   },
   "cpu": {
-    "load1": 7.91,
-    "load5": 5.83,
-    "load15": 5.36,
+    "load1": 7.92,
+    "load5": 5.77,
+    "load15": 5.27,
     "thermal_pressure": "nominal",
     "cpu_speed_limit_pct": 100,
     "top_processes": [
       {
-        "cpu": 98.1,
-        "mem": 0.1,
+        "cpu": 98.2,
+        "mem": 1.1,
         "name": "Python"
       },
       {
-        "cpu": 56.0,
-        "mem": 1.6,
+        "cpu": 12.9,
+        "mem": 1.2,
         "name": "python3"
       },
       {
-        "cpu": 19.0,
-        "mem": 0.2,
-        "name": "Python"
+        "cpu": 12.6,
+        "mem": 0.3,
+        "name": "python3"
       },
       {
-        "cpu": 14.4,
-        "mem": 0.4,
-        "name": "Python"
+        "cpu": 6.9,
+        "mem": 3.9,
+        "name": "claude"
       },
       {
-        "cpu": 9.0,
-        "mem": 3.7,
+        "cpu": 5.4,
+        "mem": 3.8,
         "name": "claude"
       }
     ]
@@ -72,12 +72,12 @@
   "disk": {
     "total_gb": 228.0,
     "used_gb": 165.0,
-    "free_gb": 25.0,
+    "free_gb": 26.0,
     "pct_used": 87.0,
-    "smart_status": "Verified"
+    "smart_status": ""
   },
   "network": {
-    "latency_ms": 19.317,
+    "latency_ms": 11.533,
     "packet_loss_pct": 0.0,
     "down_mbps": 0.33,
     "up_mbps": 0.98,
@@ -97,7 +97,7 @@
   "system": {
     "macos_version": "26.5.1",
     "boot_time": "2026-11-25T15:03:22+08:00",
-    "uptime_s": 697701,
+    "uptime_s": 698337,
     "unexpected_reboot": false,
     "panic_count_7d": 0,
     "display_asleep": null
@@ -105,8 +105,8 @@
   "activity": {
     "running_apps": 9,
     "apps_with_windows": 9,
-    "registered_apps": 62,
-    "active_claude_sessions": 0,
+    "registered_apps": 56,
+    "active_claude_sessions": 43,
     "hermes_sessions_count": 173
   },
   "battery_condition": {
@@ -206,7 +206,7 @@
     "overall": "yellow",
     "details": {
       "power": "green",
-      "memory": "yellow",
+      "memory": "green",
       "cpu_thermal": "yellow",
       "disk": "green",
       "network": "green",
