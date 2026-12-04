@@ -1,10 +1,10 @@
 {
-  "ts": "2026-12-05T02:45:14+08:00",
+  "ts": "2026-12-05T03:00:54+08:00",
   "host": "MacBookAir",
   "collector_version": "0.1.0",
   "meta": {
     "collector_ok": true,
-    "duration_ms": 13295,
+    "duration_ms": 7101,
     "errors": []
   },
   "power": {
@@ -12,7 +12,7 @@
     "charge_pct": 100,
     "state": "charged",
     "cycle_count": 1441.0,
-    "temperature_c": 31.3,
+    "temperature_c": 31.2,
     "design_capacity_mah": 4382.0,
     "current_capacity_pct": 100.0,
     "is_charging": false,
@@ -20,51 +20,51 @@
   },
   "memory": {
     "total_gb": 8.0,
-    "free_pct": 41.0,
-    "pressure_level": "normal",
-    "swap_used_mb": 3449.4,
+    "free_pct": 36.0,
+    "pressure_level": "warn",
+    "swap_used_mb": 3008.6,
     "swap_total_mb": 4096.0,
-    "compressed_mb": 2302.6,
-    "wired_mb": 2154.6,
+    "compressed_mb": 2673.8,
+    "wired_mb": 2169.6,
     "breakdown": {
-      "hermes_mb": 639,
-      "hermes_procs": 17,
-      "claude_mb": 1029,
+      "hermes_mb": 228,
+      "hermes_procs": 16,
+      "claude_mb": 993,
       "claude_procs": 11,
-      "other_mb": 2301,
-      "other_procs": 451
+      "other_mb": 1952,
+      "other_procs": 439
     }
   },
   "cpu": {
-    "load1": 2.32,
-    "load5": 4.21,
-    "load15": 3.61,
+    "load1": 3.1,
+    "load5": 2.36,
+    "load15": 2.65,
     "thermal_pressure": "nominal",
     "cpu_speed_limit_pct": 100,
     "top_processes": [
       {
-        "cpu": 40.3,
-        "mem": 0.4,
-        "name": "XprotectService"
-      },
-      {
-        "cpu": 23.8,
-        "mem": 2.2,
-        "name": "python3"
-      },
-      {
-        "cpu": 20.2,
+        "cpu": 22.2,
         "mem": 0.3,
         "name": "WindowServer"
       },
       {
-        "cpu": 11.9,
+        "cpu": 17.7,
         "mem": 0.2,
         "name": "Python"
       },
       {
-        "cpu": 11.4,
-        "mem": 0.2,
+        "cpu": 8.6,
+        "mem": 1.5,
+        "name": "python3"
+      },
+      {
+        "cpu": 1.7,
+        "mem": 0.1,
+        "name": "rapportd"
+      },
+      {
+        "cpu": 1.2,
+        "mem": 0.1,
         "name": "Python"
       }
     ]
@@ -77,10 +77,10 @@
     "smart_status": "Verified"
   },
   "network": {
-    "latency_ms": 9.369,
+    "latency_ms": 8.657,
     "packet_loss_pct": 0.0,
-    "down_mbps": 0.87,
-    "up_mbps": 0.29,
+    "down_mbps": 0.13,
+    "up_mbps": 0.07,
     "wifi": {
       "signal_dbm": -26,
       "noise_dbm": -93,
@@ -97,7 +97,7 @@
   "system": {
     "macos_version": "26.5.1",
     "boot_time": "2026-11-25T15:03:22+08:00",
-    "uptime_s": 819715,
+    "uptime_s": 820654,
     "unexpected_reboot": false,
     "panic_count_7d": 0,
     "display_asleep": null
@@ -105,8 +105,8 @@
   "activity": {
     "running_apps": 9,
     "apps_with_windows": 9,
-    "registered_apps": 65,
-    "active_claude_sessions": 19,
+    "registered_apps": 67,
+    "active_claude_sessions": 20,
     "hermes_sessions_count": 173
   },
   "battery_condition": {
@@ -206,7 +206,7 @@
     "overall": "yellow",
     "details": {
       "power": "green",
-      "memory": "green",
+      "memory": "yellow",
       "cpu_thermal": "green",
       "disk": "yellow",
       "network": "green",
