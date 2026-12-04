@@ -1,10 +1,10 @@
 {
-  "ts": "2026-12-04T17:03:51+08:00",
+  "ts": "2026-12-04T17:19:12+08:00",
   "host": "MacBookAir",
   "collector_version": "0.1.0",
   "meta": {
     "collector_ok": true,
-    "duration_ms": 5243,
+    "duration_ms": 9888,
     "errors": []
   },
   "power": {
@@ -20,51 +20,51 @@
   },
   "memory": {
     "total_gb": 8.0,
-    "free_pct": 47.0,
+    "free_pct": 46.0,
     "pressure_level": "normal",
-    "swap_used_mb": 2796.8,
+    "swap_used_mb": 2780.8,
     "swap_total_mb": 4096.0,
-    "compressed_mb": 2045.5,
-    "wired_mb": 1972.0,
+    "compressed_mb": 2106.4,
+    "wired_mb": 1969.8,
     "breakdown": {
-      "hermes_mb": 192,
+      "hermes_mb": 195,
       "hermes_procs": 14,
-      "claude_mb": 1915,
+      "claude_mb": 1655,
       "claude_procs": 11,
-      "other_mb": 1589,
-      "other_procs": 437
+      "other_mb": 1709,
+      "other_procs": 434
     }
   },
   "cpu": {
-    "load1": 2.08,
-    "load5": 2.12,
-    "load15": 1.96,
+    "load1": 1.65,
+    "load5": 2.03,
+    "load15": 2.03,
     "thermal_pressure": "nominal",
     "cpu_speed_limit_pct": 100,
     "top_processes": [
       {
-        "cpu": 22.7,
+        "cpu": 23.9,
         "mem": 0.3,
         "name": "WindowServer"
       },
       {
-        "cpu": 16.5,
+        "cpu": 18.8,
         "mem": 0.2,
         "name": "Python"
       },
       {
-        "cpu": 12.5,
-        "mem": 1.5,
+        "cpu": 1.8,
+        "mem": 1.6,
         "name": "python3"
       },
       {
-        "cpu": 12.4,
-        "mem": 2.0,
-        "name": "claude"
+        "cpu": 0.9,
+        "mem": 0.1,
+        "name": "launchd"
       },
       {
-        "cpu": 4.8,
-        "mem": 4.7,
+        "cpu": 0.8,
+        "mem": 3.9,
         "name": "claude"
       }
     ]
@@ -77,13 +77,13 @@
     "smart_status": "Verified"
   },
   "network": {
-    "latency_ms": 14.489,
+    "latency_ms": 10.447,
     "packet_loss_pct": 0.0,
-    "down_mbps": 0.21,
-    "up_mbps": 0.08,
+    "down_mbps": 0.1,
+    "up_mbps": 0.03,
     "wifi": {
-      "signal_dbm": -25,
-      "noise_dbm": -93,
+      "signal_dbm": -27,
+      "noise_dbm": -90,
       "phy": "802.11ax",
       "channel": "157 (5GHz, 80MHz)"
     }
@@ -97,7 +97,7 @@
   "system": {
     "macos_version": "26.5.1",
     "boot_time": "2026-11-25T15:03:22+08:00",
-    "uptime_s": 784832,
+    "uptime_s": 785755,
     "unexpected_reboot": false,
     "panic_count_7d": 0,
     "display_asleep": null
@@ -105,7 +105,7 @@
   "activity": {
     "running_apps": 9,
     "apps_with_windows": 9,
-    "registered_apps": 60,
+    "registered_apps": 59,
     "active_claude_sessions": 11,
     "hermes_sessions_count": 173
   },
