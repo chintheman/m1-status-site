@@ -1,10 +1,10 @@
 {
-  "ts": "2026-12-04T11:10:47+08:00",
+  "ts": "2026-12-04T11:21:10+08:00",
   "host": "MacBookAir",
   "collector_version": "0.1.0",
   "meta": {
     "collector_ok": true,
-    "duration_ms": 5348,
+    "duration_ms": 4932,
     "errors": []
   },
   "power": {
@@ -24,48 +24,48 @@
     "pressure_level": "warn",
     "swap_used_mb": 2153.6,
     "swap_total_mb": 3072.0,
-    "compressed_mb": 2622.7,
-    "wired_mb": 1931.5,
+    "compressed_mb": 2617.9,
+    "wired_mb": 1936.0,
     "breakdown": {
-      "hermes_mb": 193,
+      "hermes_mb": 190,
       "hermes_procs": 14,
-      "claude_mb": 1527,
+      "claude_mb": 1406,
       "claude_procs": 11,
-      "other_mb": 1973,
-      "other_procs": 430
+      "other_mb": 1844,
+      "other_procs": 449
     }
   },
   "cpu": {
-    "load1": 2.02,
-    "load5": 2.4,
-    "load15": 2.37,
+    "load1": 1.24,
+    "load5": 1.72,
+    "load15": 2.03,
     "thermal_pressure": "nominal",
     "cpu_speed_limit_pct": 100,
     "top_processes": [
       {
-        "cpu": 34.6,
-        "mem": 0.3,
+        "cpu": 23.4,
+        "mem": 0.4,
         "name": "WindowServer"
       },
       {
-        "cpu": 18.5,
+        "cpu": 20.7,
         "mem": 0.2,
         "name": "Python"
       },
       {
-        "cpu": 6.7,
-        "mem": 0.1,
-        "name": "corebrightnessd"
-      },
-      {
-        "cpu": 5.8,
+        "cpu": 9.1,
         "mem": 1.5,
         "name": "python3"
       },
       {
-        "cpu": 4.8,
-        "mem": 0.2,
-        "name": "ControlCenter"
+        "cpu": 5.3,
+        "mem": 0.1,
+        "name": "Python"
+      },
+      {
+        "cpu": 2.3,
+        "mem": 0.1,
+        "name": "launchd"
       }
     ]
   },
@@ -77,10 +77,10 @@
     "smart_status": "Verified"
   },
   "network": {
-    "latency_ms": 10.222,
+    "latency_ms": 10.287,
     "packet_loss_pct": 0.0,
-    "down_mbps": 0.03,
-    "up_mbps": 0.02,
+    "down_mbps": 0.09,
+    "up_mbps": 0.04,
     "wifi": {
       "signal_dbm": -26,
       "noise_dbm": -91,
@@ -97,7 +97,7 @@
   "system": {
     "macos_version": "26.5.1",
     "boot_time": "2026-11-25T15:03:22+08:00",
-    "uptime_s": 763648,
+    "uptime_s": 764271,
     "unexpected_reboot": false,
     "panic_count_7d": 0,
     "display_asleep": null
