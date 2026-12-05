@@ -1,10 +1,10 @@
 {
-  "ts": "2026-12-05T22:52:38+08:00",
+  "ts": "2026-12-05T23:08:12+08:00",
   "host": "MacBookAir",
   "collector_version": "0.1.0",
   "meta": {
     "collector_ok": true,
-    "duration_ms": 6199,
+    "duration_ms": 20831,
     "errors": []
   },
   "power": {
@@ -20,70 +20,70 @@
   },
   "memory": {
     "total_gb": 8.0,
-    "free_pct": 41.0,
-    "pressure_level": "normal",
-    "swap_used_mb": 4372.5,
+    "free_pct": 30.0,
+    "pressure_level": "warn",
+    "swap_used_mb": 4109.7,
     "swap_total_mb": 5120.0,
-    "compressed_mb": 1842.0,
-    "wired_mb": 2598.9,
+    "compressed_mb": 2730.5,
+    "wired_mb": 2563.4,
     "breakdown": {
-      "hermes_mb": 220,
-      "hermes_procs": 16,
-      "claude_mb": 1480,
+      "hermes_mb": 156,
+      "hermes_procs": 15,
+      "claude_mb": 705,
       "claude_procs": 11,
-      "other_mb": 1772,
-      "other_procs": 535
+      "other_mb": 2812,
+      "other_procs": 555
     }
   },
   "cpu": {
-    "load1": 6.06,
-    "load5": 7.39,
-    "load15": 6.69,
+    "load1": 5.72,
+    "load5": 6.37,
+    "load15": 6.27,
     "thermal_pressure": "nominal",
     "cpu_speed_limit_pct": 100,
     "top_processes": [
       {
-        "cpu": 97.6,
-        "mem": 0.4,
-        "name": "XprotectService"
+        "cpu": 27.1,
+        "mem": 1.0,
+        "name": "chrome-headless-shell"
       },
       {
-        "cpu": 19.2,
-        "mem": 4.7,
-        "name": "claude"
-      },
-      {
-        "cpu": 18.6,
-        "mem": 0.2,
-        "name": "Python"
-      },
-      {
-        "cpu": 14.4,
+        "cpu": 17.4,
         "mem": 0.3,
         "name": "WindowServer"
       },
       {
-        "cpu": 8.3,
-        "mem": 1.6,
-        "name": "python3"
+        "cpu": 16.5,
+        "mem": 1.4,
+        "name": "claude"
+      },
+      {
+        "cpu": 15.5,
+        "mem": 1.2,
+        "name": "chrome-headless-shell"
+      },
+      {
+        "cpu": 14.5,
+        "mem": 0.2,
+        "name": "Python"
       }
     ]
   },
   "disk": {
     "total_gb": 228.0,
     "used_gb": 174.0,
-    "free_gb": 15.0,
+    "free_gb": 14.0,
     "pct_used": 93.0,
     "smart_status": "Verified"
   },
   "network": {
-    "latency_ms": 8.363,
+    "latency_ms": 8.872,
     "packet_loss_pct": 0.0,
-    "down_mbps": 0.07,
-    "up_mbps": 0.09,
+    "down_mbps": 0.15,
+    "up_mbps": 0.07,
     "wifi": {
-      "signal_dbm": -25,
-      "noise_dbm": -92,
+      "signal_dbm": -26,
+      "noise_dbm": -93,
       "phy": "802.11ax",
       "channel": "157 (5GHz, 80MHz)"
     }
@@ -97,16 +97,16 @@
   "system": {
     "macos_version": "26.5.1",
     "boot_time": "2026-11-25T15:03:22+08:00",
-    "uptime_s": 892159,
+    "uptime_s": 893092,
     "unexpected_reboot": false,
     "panic_count_7d": 0,
     "display_asleep": null
   },
   "activity": {
-    "running_apps": 9,
-    "apps_with_windows": 9,
-    "registered_apps": 67,
-    "active_claude_sessions": 16,
+    "running_apps": 61,
+    "apps_with_windows": null,
+    "registered_apps": 61,
+    "active_claude_sessions": 17,
     "hermes_sessions_count": 173
   },
   "battery_condition": {
@@ -206,7 +206,7 @@
     "overall": "yellow",
     "details": {
       "power": "green",
-      "memory": "green",
+      "memory": "yellow",
       "cpu_thermal": "yellow",
       "disk": "yellow",
       "network": "green",
