@@ -1,7 +1,7 @@
 name: deadman
 on:
   schedule:
-    - cron: '*/15 * * * *'
+    - cron: '7 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -16,7 +16,7 @@ jobs:
           DATA_URLS: >-
             https://chintheman.github.io/m1-status-site/data/latest-public.json
             https://raw.githubusercontent.com/chintheman/m1-status-site/main/data/latest-public.json
-          MAX_AGE_S: "1800"
+          MAX_AGE_S: "7800"
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
           TG_THREAD_ID: ${{ secrets.TG_THREAD_ID }}
