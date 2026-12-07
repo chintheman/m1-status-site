@@ -1,10 +1,10 @@
 {
-  "ts": "2026-12-07T12:22:45+08:00",
+  "ts": "2026-12-07T12:44:36+08:00",
   "host": "MacBookAir",
   "collector_version": "0.1.0",
   "meta": {
     "collector_ok": true,
-    "duration_ms": 45982,
+    "duration_ms": 37479,
     "errors": []
   },
   "power": {
@@ -20,70 +20,70 @@
   },
   "memory": {
     "total_gb": 8.0,
-    "free_pct": 24.0,
+    "free_pct": 25.0,
     "pressure_level": "warn",
-    "swap_used_mb": 4324.0,
-    "swap_total_mb": 5120.0,
-    "compressed_mb": 2668.1,
-    "wired_mb": 3070.7,
+    "swap_used_mb": 4740.7,
+    "swap_total_mb": 6144.0,
+    "compressed_mb": 2643.5,
+    "wired_mb": 3065.7,
     "breakdown": {
-      "hermes_mb": 182,
+      "hermes_mb": 230,
       "hermes_procs": 19,
-      "claude_mb": 932,
+      "claude_mb": 653,
       "claude_procs": 11,
-      "other_mb": 1597,
-      "other_procs": 567
+      "other_mb": 1971,
+      "other_procs": 628
     }
   },
   "cpu": {
-    "load1": 12.63,
-    "load5": 12.36,
-    "load15": 12.75,
+    "load1": 8.27,
+    "load5": 9.54,
+    "load15": 10.44,
     "thermal_pressure": "nominal",
     "cpu_speed_limit_pct": 100,
     "top_processes": [
       {
-        "cpu": 36.4,
-        "mem": 4.5,
-        "name": "claude"
+        "cpu": 79.1,
+        "mem": 0.4,
+        "name": "XprotectService"
       },
       {
-        "cpu": 36.4,
-        "mem": 0.3,
-        "name": "Python"
-      },
-      {
-        "cpu": 35.0,
-        "mem": 0.8,
+        "cpu": 34.9,
+        "mem": 0.4,
         "name": "python3"
       },
       {
-        "cpu": 31.5,
+        "cpu": 29.8,
         "mem": 0.4,
-        "name": "Python"
+        "name": "postgres"
       },
       {
-        "cpu": 29.6,
-        "mem": 3.8,
+        "cpu": 27.8,
+        "mem": 4.0,
         "name": "claude"
+      },
+      {
+        "cpu": 24.4,
+        "mem": 0.4,
+        "name": "postgres"
       }
     ]
   },
   "disk": {
     "total_gb": 228.0,
-    "used_gb": 174.0,
-    "free_gb": 14.0,
-    "pct_used": 93.0,
-    "smart_status": ""
+    "used_gb": 175.0,
+    "free_gb": 13.0,
+    "pct_used": 94.0,
+    "smart_status": "Verified"
   },
   "network": {
-    "latency_ms": 14.345,
+    "latency_ms": 10.845,
     "packet_loss_pct": 0.0,
-    "down_mbps": 0.18,
-    "up_mbps": 0.41,
+    "down_mbps": 0.07,
+    "up_mbps": 0.14,
     "wifi": {
-      "signal_dbm": -26,
-      "noise_dbm": -92,
+      "signal_dbm": -27,
+      "noise_dbm": -89,
       "phy": "802.11ax",
       "channel": "157 (5GHz, 80MHz)"
     }
@@ -97,7 +97,7 @@
   "system": {
     "macos_version": "26.5.1",
     "boot_time": "2026-11-25T15:03:22+08:00",
-    "uptime_s": 1027183,
+    "uptime_s": 1028483,
     "unexpected_reboot": false,
     "panic_count_7d": 0,
     "display_asleep": null
@@ -106,7 +106,7 @@
     "running_apps": 67,
     "apps_with_windows": null,
     "registered_apps": 67,
-    "active_claude_sessions": 27,
+    "active_claude_sessions": 0,
     "hermes_sessions_count": 173
   },
   "battery_condition": {
@@ -168,21 +168,21 @@
     }
   },
   "storage": {
-    "caches": "5.7G",
+    "caches": "5.8G",
     "downloads": null,
-    "hermes": "28G",
+    "hermes": null,
     "wiki": "2.1G"
   },
   "security": {
     "ssh": {
-      "logins_24h": 33,
-      "connections_24h": 0
+      "logins_24h": 30,
+      "connections_24h": 4
     }
   },
   "versions": {
     "claude_code": "2.1.337 (Claude Code)",
     "claude_code_latest": "2.1.337",
-    "hermes": "0.23.4",
+    "hermes": "",
     "hermes_latest": "0.23.6"
   },
   "recent_events": [],
