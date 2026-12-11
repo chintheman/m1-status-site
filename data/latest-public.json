@@ -1,18 +1,18 @@
 {
-  "ts": "2026-12-11T20:53:21+08:00",
+  "ts": "2026-12-11T21:50:09+08:00",
   "host": "MacBook-Air.local",
   "collector_version": "0.1.0",
   "meta": {
     "collector_ok": true,
-    "duration_ms": 16939,
+    "duration_ms": 7157,
     "errors": []
   },
   "power": {
     "source": "AC Power",
-    "charge_pct": 88,
+    "charge_pct": 90,
     "state": "charging",
     "cycle_count": 1441.0,
-    "temperature_c": 31.1,
+    "temperature_c": 30.8,
     "design_capacity_mah": 4382.0,
     "current_capacity_pct": 100.0,
     "is_charging": true,
@@ -20,70 +20,70 @@
   },
   "memory": {
     "total_gb": 8.0,
-    "free_pct": 55.0,
+    "free_pct": 52.0,
     "pressure_level": "normal",
-    "swap_used_mb": 0.0,
-    "swap_total_mb": null,
-    "compressed_mb": 2005.1,
-    "wired_mb": 1336.5,
+    "swap_used_mb": 845.6,
+    "swap_total_mb": 2048.0,
+    "compressed_mb": 2298.4,
+    "wired_mb": 1317.9,
     "breakdown": {
-      "hermes_mb": 302,
-      "hermes_procs": 24,
-      "claude_mb": 0,
-      "claude_procs": 0,
-      "other_mb": 7851,
-      "other_procs": 609
+      "hermes_mb": 547,
+      "hermes_procs": 20,
+      "claude_mb": 533,
+      "claude_procs": 10,
+      "other_mb": 5083,
+      "other_procs": 535
     }
   },
   "cpu": {
-    "load1": 299.15,
-    "load5": 80.22,
-    "load15": 29.58,
+    "load1": 25.8,
+    "load5": 27.46,
+    "load15": 26.63,
     "thermal_pressure": "nominal",
     "cpu_speed_limit_pct": 100,
     "top_processes": [
       {
-        "cpu": 40.7,
-        "mem": 0.0,
-        "name": "deleted_helper"
+        "cpu": 138.7,
+        "mem": 0.4,
+        "name": "mds"
       },
       {
-        "cpu": 35.8,
-        "mem": 0.3,
+        "cpu": 45.5,
+        "mem": 3.2,
+        "name": "mds_stores"
+      },
+      {
+        "cpu": 30.4,
+        "mem": 0.5,
         "name": "com.nordvpn.macos.Shield"
       },
       {
-        "cpu": 35.4,
-        "mem": 0.7,
-        "name": "WindowServer"
+        "cpu": 17.8,
+        "mem": 0.2,
+        "name": "Python"
       },
       {
-        "cpu": 33.8,
-        "mem": 0.3,
-        "name": "deleted"
-      },
-      {
-        "cpu": 32.9,
-        "mem": 0.9,
-        "name": "Runner.Listener"
+        "cpu": 13.9,
+        "mem": 0.1,
+        "name": "contextstored"
       }
     ]
   },
   "disk": {
     "total_gb": 228.0,
-    "used_gb": 149.0,
-    "free_gb": 45.0,
-    "pct_used": 77.0,
+    "used_gb": 158.0,
+    "free_gb": 33.0,
+    "pct_used": 83.0,
     "smart_status": "Verified"
   },
   "network": {
-    "latency_ms": 158.344,
+    "latency_ms": 19.953,
     "packet_loss_pct": 0.0,
-    "down_mbps": 0.0,
-    "up_mbps": 0.0,
+    "down_mbps": 0.06,
+    "up_mbps": 0.1,
     "wifi": {
-      "signal_dbm": -81,
-      "noise_dbm": -89,
+      "signal_dbm": -80,
+      "noise_dbm": -90,
       "phy": "802.11ax",
       "channel": "40 (5GHz, 80MHz)"
     }
@@ -97,16 +97,16 @@
   "system": {
     "macos_version": "26.5.1",
     "boot_time": "2026-12-11T20:52:04+08:00",
-    "uptime_s": 84,
-    "unexpected_reboot": true,
+    "uptime_s": 3489,
+    "unexpected_reboot": false,
     "panic_count_7d": 0,
     "display_asleep": null
   },
   "activity": {
-    "running_apps": 9,
-    "apps_with_windows": 9,
-    "registered_apps": 61,
-    "active_claude_sessions": 25,
+    "running_apps": 8,
+    "apps_with_windows": 8,
+    "registered_apps": 55,
+    "active_claude_sessions": 17,
     "hermes_sessions_count": 174
   },
   "battery_condition": {
@@ -201,18 +201,7 @@
     "hermes": "1.0.0",
     "hermes_latest": "1.0.1"
   },
-  "recent_events": [
-    {
-      "ts": "2026-12-11T20:53:26+08:00",
-      "type": "ip_changed",
-      "detail": "187.15.101.82 -> 187.15.102.131"
-    },
-    {
-      "ts": "2026-12-11T20:53:28+08:00",
-      "type": "reboot",
-      "detail": "boot time changed to 2026-12-11T20:52:04+08:00"
-    }
-  ],
+  "recent_events": [],
   "status": {
     "overall": "red",
     "details": {
@@ -220,7 +209,7 @@
       "memory": "green",
       "cpu_thermal": "red",
       "disk": "green",
-      "network": "yellow",
+      "network": "green",
       "services": "green",
       "updates": "yellow"
     }
