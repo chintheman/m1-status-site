@@ -1,88 +1,88 @@
 {
-  "ts": "2026-12-17T08:24:42+08:00",
+  "ts": "2026-12-17T09:25:42+08:00",
   "host": "MacBook-Air.local",
   "collector_version": "0.1.0",
   "meta": {
     "collector_ok": true,
-    "duration_ms": 3548,
+    "duration_ms": 3943,
     "errors": []
   },
   "power": {
     "source": "AC Power",
-    "charge_pct": 76,
-    "state": "charging",
+    "charge_pct": 80,
+    "state": "AC",
     "cycle_count": 1442.0,
     "temperature_c": 30.6,
     "design_capacity_mah": 4382.0,
     "current_capacity_pct": 100.0,
-    "is_charging": true,
+    "is_charging": false,
     "drain_pct_per_hr": null
   },
   "memory": {
     "total_gb": 8.0,
-    "free_pct": 55.0,
+    "free_pct": 48.0,
     "pressure_level": "normal",
-    "swap_used_mb": 3291.4,
+    "swap_used_mb": 3147.4,
     "swap_total_mb": 4096.0,
-    "compressed_mb": 1707.5,
-    "wired_mb": 1664.2,
+    "compressed_mb": 2200.3,
+    "wired_mb": 1726.6,
     "breakdown": {
-      "hermes_mb": 442,
-      "hermes_procs": 13,
-      "claude_mb": 308,
+      "hermes_mb": 463,
+      "hermes_procs": 16,
+      "claude_mb": 279,
       "claude_procs": 9,
-      "other_mb": 4146,
-      "other_procs": 470
+      "other_mb": 4323,
+      "other_procs": 547
     }
   },
   "cpu": {
-    "load1": 2.02,
-    "load5": 2.0,
-    "load15": 1.97,
+    "load1": 1.82,
+    "load5": 1.93,
+    "load15": 1.99,
     "thermal_pressure": "nominal",
     "cpu_speed_limit_pct": 100,
     "top_processes": [
       {
         "cpu": 39.3,
-        "mem": 0.7,
+        "mem": 0.6,
         "name": "WindowServer"
       },
       {
-        "cpu": 20.7,
-        "mem": 0.2,
-        "name": "dasd"
+        "cpu": 25.7,
+        "mem": 2.5,
+        "name": "python3"
       },
       {
-        "cpu": 19.2,
-        "mem": 0.2,
-        "name": "Python"
+        "cpu": 22.4,
+        "mem": 0.5,
+        "name": "python3"
       },
       {
-        "cpu": 4.6,
-        "mem": 8.5,
+        "cpu": 20.3,
+        "mem": 9.8,
         "name": "com.apple.WebKit.WebContent"
       },
       {
-        "cpu": 4.4,
-        "mem": 0.1,
-        "name": "com.apple.Safari.SafeBrowsing.Service"
+        "cpu": 10.2,
+        "mem": 0.2,
+        "name": "Python"
       }
     ]
   },
   "disk": {
     "total_gb": 228.0,
-    "used_gb": 173.0,
+    "used_gb": 174.0,
     "free_gb": 16.0,
     "pct_used": 92.0,
     "smart_status": "Verified"
   },
   "network": {
-    "latency_ms": 18.826,
+    "latency_ms": 7.111,
     "packet_loss_pct": 0.0,
-    "down_mbps": 0.06,
-    "up_mbps": 0.03,
+    "down_mbps": 0.04,
+    "up_mbps": 0.02,
     "wifi": {
-      "signal_dbm": -77,
+      "signal_dbm": -76,
       "noise_dbm": -90,
       "phy": "802.11ax",
       "channel": "40 (5GHz, 80MHz)"
@@ -97,7 +97,7 @@
   "system": {
     "macos_version": "26.5.1",
     "boot_time": "2026-12-11T20:52:04+08:00",
-    "uptime_s": 473560,
+    "uptime_s": 477220,
     "unexpected_reboot": false,
     "panic_count_7d": 0,
     "display_asleep": null
@@ -105,8 +105,8 @@
   "activity": {
     "running_apps": 8,
     "apps_with_windows": 8,
-    "registered_apps": 65,
-    "active_claude_sessions": 4,
+    "registered_apps": 66,
+    "active_claude_sessions": 5,
     "hermes_sessions_count": 175
   },
   "battery_condition": {
