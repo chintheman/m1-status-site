@@ -1,10 +1,10 @@
 {
-  "ts": "2026-12-20T12:45:35+08:00",
+  "ts": "2026-12-20T13:46:30+08:00",
   "host": "MacBook-Air.local",
   "collector_version": "0.1.0",
   "meta": {
     "collector_ok": true,
-    "duration_ms": 3645,
+    "duration_ms": 3660,
     "errors": []
   },
   "power": {
@@ -20,69 +20,69 @@
   },
   "memory": {
     "total_gb": 8.0,
-    "free_pct": 65.0,
+    "free_pct": 58.0,
     "pressure_level": "normal",
-    "swap_used_mb": 7443.2,
-    "swap_total_mb": 8192.0,
-    "compressed_mb": 1031.0,
-    "wired_mb": 1526.4,
+    "swap_used_mb": 6117.9,
+    "swap_total_mb": 7168.0,
+    "compressed_mb": 1653.5,
+    "wired_mb": 1482.4,
     "breakdown": {
-      "hermes_mb": 980,
-      "hermes_procs": 12,
-      "claude_mb": 659,
+      "hermes_mb": 803,
+      "hermes_procs": 15,
+      "claude_mb": 322,
       "claude_procs": 9,
-      "other_mb": 4440,
-      "other_procs": 561
+      "other_mb": 4207,
+      "other_procs": 533
     }
   },
   "cpu": {
-    "load1": 5.23,
-    "load5": 5.67,
-    "load15": 5.51,
+    "load1": 6.33,
+    "load5": 5.15,
+    "load15": 4.42,
     "thermal_pressure": "nominal",
     "cpu_speed_limit_pct": 100,
     "top_processes": [
       {
-        "cpu": 43.2,
-        "mem": 0.3,
-        "name": "postgres: supabase_admin postgres [local] CREATE DATABASE"
+        "cpu": 26.1,
+        "mem": 0.5,
+        "name": "python"
       },
       {
-        "cpu": 37.4,
+        "cpu": 25.3,
+        "mem": 0.2,
+        "name": "postgres: postgres t299 [local] idle in transaction"
+      },
+      {
+        "cpu": 16.2,
+        "mem": 0.5,
+        "name": "python3"
+      },
+      {
+        "cpu": 14.9,
         "mem": 0.1,
         "name": "fseventsd"
       },
       {
-        "cpu": 35.8,
+        "cpu": 11.3,
         "mem": 0.2,
-        "name": "(postgres)"
-      },
-      {
-        "cpu": 29.8,
-        "mem": 0.3,
-        "name": "postgres: supabase_admin postgres [local] CREATE DATABASE"
-      },
-      {
-        "cpu": 28.6,
-        "mem": 0.3,
-        "name": "postgres: supabase_admin postgres [local] CREATE DATABASE"
+        "name": "Python"
       }
     ]
   },
   "disk": {
     "total_gb": 228.0,
-    "used_gb": 171.0,
+    "used_gb": 172.0,
     "free_gb": 14.0,
     "pct_used": 93.0,
     "smart_status": "Verified"
   },
   "network": {
-    "latency_ms": 8.338,
+    "latency_ms": 12.149,
     "packet_loss_pct": 0.0,
-    "down_mbps": 0.05,
-    "up_mbps": 0.04,
+    "down_mbps": 0.2,
+    "up_mbps": 0.07,
     "wifi": {
-      "signal_dbm": -77,
+      "signal_dbm": -79,
       "noise_dbm": -90,
       "phy": "802.11ax",
       "channel": "40 (5GHz, 80MHz)"
@@ -97,7 +97,7 @@
   "system": {
     "macos_version": "26.5.1",
     "boot_time": "2026-12-11T20:52:03+08:00",
-    "uptime_s": 748414,
+    "uptime_s": 752069,
     "unexpected_reboot": false,
     "panic_count_7d": 0,
     "display_asleep": null
@@ -105,8 +105,8 @@
   "activity": {
     "running_apps": 8,
     "apps_with_windows": 8,
-    "registered_apps": 78,
-    "active_claude_sessions": 8,
+    "registered_apps": 79,
+    "active_claude_sessions": 10,
     "hermes_sessions_count": 175
   },
   "battery_condition": {
