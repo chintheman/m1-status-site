@@ -1,10 +1,10 @@
 {
-  "ts": "2026-12-22T07:57:04+08:00",
+  "ts": "2026-12-22T08:58:07+08:00",
   "host": "MacBook-Air.local",
   "collector_version": "0.1.0",
   "meta": {
     "collector_ok": true,
-    "duration_ms": 3572,
+    "duration_ms": 4977,
     "errors": []
   },
   "power": {
@@ -12,7 +12,7 @@
     "charge_pct": 80,
     "state": "AC",
     "cycle_count": 1443.0,
-    "temperature_c": 30.6,
+    "temperature_c": 30.9,
     "design_capacity_mah": 4382.0,
     "current_capacity_pct": 100.0,
     "is_charging": false,
@@ -20,69 +20,69 @@
   },
   "memory": {
     "total_gb": 8.0,
-    "free_pct": 60.0,
+    "free_pct": 45.0,
     "pressure_level": "normal",
-    "swap_used_mb": 2333.0,
+    "swap_used_mb": 2045.2,
     "swap_total_mb": 3072.0,
-    "compressed_mb": 1383.1,
-    "wired_mb": 1620.9,
+    "compressed_mb": 2396.7,
+    "wired_mb": 1715.7,
     "breakdown": {
-      "hermes_mb": 438,
+      "hermes_mb": 340,
       "hermes_procs": 12,
-      "claude_mb": 1270,
+      "claude_mb": 563,
       "claude_procs": 12,
-      "other_mb": 3465,
-      "other_procs": 529
+      "other_mb": 3712,
+      "other_procs": 505
     }
   },
   "cpu": {
-    "load1": 5.23,
-    "load5": 4.95,
-    "load15": 4.57,
+    "load1": 8.74,
+    "load5": 8.23,
+    "load15": 9.1,
     "thermal_pressure": "nominal",
     "cpu_speed_limit_pct": 100,
     "top_processes": [
       {
-        "cpu": 25.4,
-        "mem": 0.1,
-        "name": "fseventsd"
-      },
-      {
-        "cpu": 19.9,
-        "mem": 0.2,
+        "cpu": 82.6,
+        "mem": 1.0,
         "name": "Python"
       },
       {
-        "cpu": 15.3,
+        "cpu": 81.1,
+        "mem": 1.1,
+        "name": "Python"
+      },
+      {
+        "cpu": 55.2,
+        "mem": 0.4,
+        "name": "XprotectService"
+      },
+      {
+        "cpu": 26.9,
         "mem": 3.8,
-        "name": "python3"
+        "name": "claude"
       },
       {
-        "cpu": 13.2,
-        "mem": 0.2,
-        "name": "postgres: postgres t90 [local] CREATE TABLE"
-      },
-      {
-        "cpu": 10.6,
-        "mem": 0.1,
-        "name": "psql"
+        "cpu": 11.5,
+        "mem": 1.5,
+        "name": "chrome-headless-shell"
       }
     ]
   },
   "disk": {
     "total_gb": 228.0,
-    "used_gb": 174.0,
-    "free_gb": 17.0,
+    "used_gb": 175.0,
+    "free_gb": 16.0,
     "pct_used": 92.0,
     "smart_status": "Verified"
   },
   "network": {
-    "latency_ms": 9.491,
+    "latency_ms": 8.392,
     "packet_loss_pct": 0.0,
-    "down_mbps": 0.06,
-    "up_mbps": 0.06,
+    "down_mbps": 0.32,
+    "up_mbps": 0.1,
     "wifi": {
-      "signal_dbm": -75,
+      "signal_dbm": -73,
       "noise_dbm": -90,
       "phy": "802.11ax",
       "channel": "40 (5GHz, 80MHz)"
@@ -97,7 +97,7 @@
   "system": {
     "macos_version": "26.5.1",
     "boot_time": "2026-12-11T20:52:03+08:00",
-    "uptime_s": 903903,
+    "uptime_s": 907566,
     "unexpected_reboot": false,
     "panic_count_7d": 0,
     "display_asleep": null
@@ -105,12 +105,12 @@
   "activity": {
     "running_apps": 5,
     "apps_with_windows": 5,
-    "registered_apps": 56,
-    "active_claude_sessions": 6,
+    "registered_apps": 49,
+    "active_claude_sessions": 11,
     "hermes_sessions_count": 151
   },
   "battery_condition": {
-    "cycle_count": 1442.0,
+    "cycle_count": 1443.0,
     "max_capacity_pct": 73.0,
     "condition": "Service Recommended"
   },
@@ -203,11 +203,11 @@
   },
   "recent_events": [],
   "status": {
-    "overall": "yellow",
+    "overall": "red",
     "details": {
       "power": "green",
       "memory": "green",
-      "cpu_thermal": "yellow",
+      "cpu_thermal": "red",
       "disk": "yellow",
       "network": "green",
       "services": "green",
