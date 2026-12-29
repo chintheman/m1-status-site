@@ -1,10 +1,10 @@
 {
-  "ts": "2026-12-30T00:27:53+08:00",
+  "ts": "2026-12-30T01:23:42+08:00",
   "host": "MacBook-Air.local",
   "collector_version": "0.1.0",
   "meta": {
     "collector_ok": true,
-    "duration_ms": 3633,
+    "duration_ms": 84721,
     "errors": []
   },
   "power": {
@@ -12,7 +12,7 @@
     "charge_pct": 100,
     "state": "charged",
     "cycle_count": 1444.0,
-    "temperature_c": 30.5,
+    "temperature_c": 30.6,
     "design_capacity_mah": 4382.0,
     "current_capacity_pct": 100.0,
     "is_charging": false,
@@ -20,70 +20,70 @@
   },
   "memory": {
     "total_gb": 8.0,
-    "free_pct": 55.0,
+    "free_pct": 74.0,
     "pressure_level": "normal",
-    "swap_used_mb": 1661.1,
-    "swap_total_mb": 3072.0,
-    "compressed_mb": 2161.0,
-    "wired_mb": 1254.4,
+    "swap_used_mb": 2853.4,
+    "swap_total_mb": 4096.0,
+    "compressed_mb": 681.2,
+    "wired_mb": 1247.5,
     "breakdown": {
-      "hermes_mb": 481,
-      "hermes_procs": 12,
-      "claude_mb": 751,
+      "hermes_mb": 591,
+      "hermes_procs": 11,
+      "claude_mb": 1010,
       "claude_procs": 12,
-      "other_mb": 4800,
-      "other_procs": 622
+      "other_mb": 5174,
+      "other_procs": 596
     }
   },
   "cpu": {
-    "load1": 2.18,
-    "load5": 2.65,
-    "load15": 2.12,
+    "load1": 2.68,
+    "load5": 4.35,
+    "load15": 5.59,
     "thermal_pressure": "nominal",
     "cpu_speed_limit_pct": 100,
     "top_processes": [
       {
-        "cpu": 99.5,
-        "mem": 0.0,
-        "name": "ugrep"
-      },
-      {
-        "cpu": 15.6,
-        "mem": 0.2,
-        "name": "Python"
-      },
-      {
-        "cpu": 3.4,
+        "cpu": 30.0,
         "mem": 0.1,
+        "name": "sshd-session: 0xsteamboat@notty"
+      },
+      {
+        "cpu": 15.3,
+        "mem": 0.2,
         "name": "Python"
       },
       {
-        "cpu": 3.2,
-        "mem": 0.2,
-        "name": "launchd"
+        "cpu": 8.8,
+        "mem": 0.5,
+        "name": "io.tailscale.ipn.macsys.network-extension"
       },
       {
-        "cpu": 3.0,
-        "mem": 0.2,
-        "name": "mdworker_shared"
+        "cpu": 7.8,
+        "mem": 3.6,
+        "name": "python3"
+      },
+      {
+        "cpu": 3.5,
+        "mem": 0.4,
+        "name": "com.apple.DriverKit-AppleBCMWLAN"
       }
     ]
   },
   "disk": {
     "total_gb": 228.0,
-    "used_gb": 180.0,
-    "free_gb": 22.0,
+    "used_gb": 181.0,
+    "free_gb": 20.0,
     "pct_used": 90.0,
     "smart_status": "Verified"
   },
   "network": {
-    "latency_ms": 7.269,
+    "latency_ms": 22.95,
     "packet_loss_pct": 0.0,
-    "down_mbps": 0.16,
-    "up_mbps": 0.14,
+    "down_mbps": 1.0,
+    "up_mbps": 8.4,
     "wifi": {
-      "signal_dbm": -79,
-      "noise_dbm": -87,
+      "signal_dbm": -77,
+      "noise_dbm": -88,
       "phy": "802.11ax",
       "channel": "40 (5GHz, 80MHz)"
     }
@@ -97,7 +97,7 @@
   "system": {
     "macos_version": "26.5.1",
     "boot_time": "2026-12-29T01:20:19+08:00",
-    "uptime_s": 83256,
+    "uptime_s": 86606,
     "unexpected_reboot": false,
     "panic_count_7d": 0,
     "display_asleep": null
@@ -105,8 +105,8 @@
   "activity": {
     "running_apps": 6,
     "apps_with_windows": 6,
-    "registered_apps": 68,
-    "active_claude_sessions": 14,
+    "registered_apps": 67,
+    "active_claude_sessions": 13,
     "hermes_sessions_count": 135
   },
   "battery_condition": {
@@ -168,35 +168,35 @@
   },
   "token_usage": {
     "hermes": {
-      "sessions": null,
-      "messages": null,
-      "input_tokens": null,
-      "output_tokens": null,
-      "total_tokens": null,
-      "top_model": null
+      "sessions": 153,
+      "messages": 2659,
+      "input_tokens": 3107130,
+      "output_tokens": 622724,
+      "total_tokens": 97725118,
+      "top_model": "deepseek-flash"
     },
     "claude": {
-      "active_files_24h": 2,
-      "input_tokens_24h": 0,
-      "output_tokens_24h": 0,
-      "cache_read_24h": 0,
-      "cache_creation_24h": 0
+      "active_files_24h": 80,
+      "input_tokens_24h": 106957,
+      "output_tokens_24h": 35993083,
+      "cache_read_24h": 11861527442,
+      "cache_creation_24h": 303151442
     }
   },
   "storage": {
-    "caches": "4.4G",
+    "caches": "3.9G",
     "downloads": null,
     "hermes": "26G",
     "wiki": "2.0G"
   },
   "security": {
     "ssh": {
-      "logins_24h": 0,
-      "connections_24h": 0
+      "logins_24h": 54,
+      "connections_24h": 16
     }
   },
   "versions": {
-    "claude_code": "2.1.354 (Claude Code)",
+    "claude_code": "2.1.358 (Claude Code)",
     "claude_code_latest": "2.1.358",
     "hermes": "1.0.0",
     "hermes_latest": "1.1.2"
@@ -208,7 +208,7 @@
       "power": "green",
       "memory": "green",
       "cpu_thermal": "green",
-      "disk": "green",
+      "disk": "yellow",
       "network": "green",
       "services": "green",
       "updates": "yellow"
