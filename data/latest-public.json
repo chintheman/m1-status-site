@@ -1,10 +1,10 @@
 {
-  "ts": "2026-12-31T01:29:06+08:00",
+  "ts": "2026-12-31T02:31:21+08:00",
   "host": "MacBook-Air.local",
   "collector_version": "0.1.0",
   "meta": {
     "collector_ok": true,
-    "duration_ms": 61730,
+    "duration_ms": 6213,
     "errors": []
   },
   "power": {
@@ -12,7 +12,7 @@
     "charge_pct": 100,
     "state": "charged",
     "cycle_count": 1444.0,
-    "temperature_c": 30.6,
+    "temperature_c": 30.7,
     "design_capacity_mah": 4382.0,
     "current_capacity_pct": 100.0,
     "is_charging": false,
@@ -20,52 +20,52 @@
   },
   "memory": {
     "total_gb": 8.0,
-    "free_pct": 75.0,
+    "free_pct": 70.0,
     "pressure_level": "normal",
-    "swap_used_mb": 2867.0,
+    "swap_used_mb": 2603.6,
     "swap_total_mb": 4096.0,
-    "compressed_mb": 467.7,
-    "wired_mb": 1367.2,
+    "compressed_mb": 938.5,
+    "wired_mb": 1256.2,
     "breakdown": {
-      "hermes_mb": 932,
-      "hermes_procs": 10,
-      "claude_mb": 410,
+      "hermes_mb": 1035,
+      "hermes_procs": 13,
+      "claude_mb": 368,
       "claude_procs": 4,
-      "other_mb": 5457,
-      "other_procs": 527
+      "other_mb": 5705,
+      "other_procs": 555
     }
   },
   "cpu": {
-    "load1": 1.21,
-    "load5": 1.54,
-    "load15": 1.59,
+    "load1": 1.35,
+    "load5": 1.7,
+    "load15": 1.92,
     "thermal_pressure": "nominal",
     "cpu_speed_limit_pct": 100,
     "top_processes": [
       {
-        "cpu": 17.5,
+        "cpu": 21.3,
         "mem": 0.2,
         "name": "Python"
       },
       {
-        "cpu": 7.5,
-        "mem": 9.3,
+        "cpu": 10.7,
+        "mem": 0.3,
+        "name": "Finder"
+      },
+      {
+        "cpu": 8.1,
+        "mem": 9.2,
         "name": "python3"
       },
       {
-        "cpu": 1.6,
-        "mem": 10.0,
+        "cpu": 2.3,
+        "mem": 0.8,
+        "name": "claude"
+      },
+      {
+        "cpu": 2.1,
+        "mem": 7.2,
         "name": "com.apple.WebKit.WebContent"
-      },
-      {
-        "cpu": 0.9,
-        "mem": 0.2,
-        "name": "launchd"
-      },
-      {
-        "cpu": 0.7,
-        "mem": 0.1,
-        "name": "opendirectoryd"
       }
     ]
   },
@@ -77,12 +77,12 @@
     "smart_status": "Verified"
   },
   "network": {
-    "latency_ms": 7.131,
+    "latency_ms": 7.756,
     "packet_loss_pct": 0.0,
-    "down_mbps": 0.13,
+    "down_mbps": 0.07,
     "up_mbps": 0.02,
     "wifi": {
-      "signal_dbm": -80,
+      "signal_dbm": -78,
       "noise_dbm": -90,
       "phy": "802.11ax",
       "channel": "40 (5GHz, 80MHz)"
@@ -97,7 +97,7 @@
   "system": {
     "macos_version": "26.5.1",
     "boot_time": "2026-12-29T01:20:19+08:00",
-    "uptime_s": 173331,
+    "uptime_s": 177067,
     "unexpected_reboot": false,
     "panic_count_7d": 0,
     "display_asleep": null
@@ -105,7 +105,7 @@
   "activity": {
     "running_apps": 6,
     "apps_with_windows": 6,
-    "registered_apps": 60,
+    "registered_apps": 65,
     "active_claude_sessions": 2,
     "hermes_sessions_count": 160
   },
