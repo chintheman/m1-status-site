@@ -1,10 +1,10 @@
 {
-  "ts": "2027-01-03T01:51:49+08:00",
+  "ts": "2027-01-03T02:53:15+08:00",
   "host": "MacBook-Air.local",
   "collector_version": "0.1.0",
   "meta": {
     "collector_ok": true,
-    "duration_ms": 5875,
+    "duration_ms": 5756,
     "errors": []
   },
   "power": {
@@ -12,7 +12,7 @@
     "charge_pct": 100,
     "state": "charged",
     "cycle_count": 1444.0,
-    "temperature_c": 30.4,
+    "temperature_c": 30.6,
     "design_capacity_mah": 4382.0,
     "current_capacity_pct": 100.0,
     "is_charging": false,
@@ -20,52 +20,52 @@
   },
   "memory": {
     "total_gb": 8.0,
-    "free_pct": 55.0,
+    "free_pct": 54.0,
     "pressure_level": "normal",
-    "swap_used_mb": 2562.1,
+    "swap_used_mb": 2522.1,
     "swap_total_mb": 4096.0,
-    "compressed_mb": 2140.0,
-    "wired_mb": 1261.1,
+    "compressed_mb": 2157.6,
+    "wired_mb": 1263.4,
     "breakdown": {
-      "hermes_mb": 986,
+      "hermes_mb": 933,
       "hermes_procs": 12,
-      "claude_mb": 287,
+      "claude_mb": 313,
       "claude_procs": 4,
-      "other_mb": 3984,
-      "other_procs": 608
+      "other_mb": 4142,
+      "other_procs": 609
     }
   },
   "cpu": {
-    "load1": 1.62,
-    "load5": 1.4,
-    "load15": 1.41,
+    "load1": 1.58,
+    "load5": 1.89,
+    "load15": 1.85,
     "thermal_pressure": "nominal",
     "cpu_speed_limit_pct": 100,
     "top_processes": [
       {
-        "cpu": 19.2,
+        "cpu": 21.9,
+        "mem": 9.1,
+        "name": "python3"
+      },
+      {
+        "cpu": 12.1,
         "mem": 0.2,
         "name": "Python"
       },
       {
-        "cpu": 4.3,
-        "mem": 9.8,
-        "name": "python3"
-      },
-      {
-        "cpu": 1.0,
+        "cpu": 0.7,
         "mem": 0.2,
         "name": "launchd"
       },
       {
-        "cpu": 1.0,
-        "mem": 0.5,
-        "name": "python3"
-      },
-      {
-        "cpu": 0.9,
+        "cpu": 0.7,
         "mem": 0.0,
         "name": "notifyd"
+      },
+      {
+        "cpu": 0.5,
+        "mem": 0.1,
+        "name": "opendirectoryd"
       }
     ]
   },
@@ -77,13 +77,13 @@
     "smart_status": "Verified"
   },
   "network": {
-    "latency_ms": 7.455,
+    "latency_ms": 8.664,
     "packet_loss_pct": 0.0,
     "down_mbps": 0.04,
     "up_mbps": 0.02,
     "wifi": {
-      "signal_dbm": -81,
-      "noise_dbm": -87,
+      "signal_dbm": -76,
+      "noise_dbm": -90,
       "phy": "802.11ax",
       "channel": "40 (5GHz, 80MHz)"
     }
@@ -97,7 +97,7 @@
   "system": {
     "macos_version": "26.5.1",
     "boot_time": "2026-12-29T01:20:19+08:00",
-    "uptime_s": 433894,
+    "uptime_s": 437580,
     "unexpected_reboot": false,
     "panic_count_7d": 0,
     "display_asleep": null
@@ -116,7 +116,7 @@
   },
   "updates": {
     "brew": {
-      "count": 126,
+      "count": 127,
       "packages": [
         "aom",
         "apache-arrow",
